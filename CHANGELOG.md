@@ -6,3 +6,4 @@ This log tracks architectural and documentation refinements.
 - `2025-06-13` — rephrase TL;DR
 - `2025-06-25` — refine engineering invariants
 - `2025-06-25` — tighten decisions section
+- `2025-06-25` — badges + status
