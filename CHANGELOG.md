@@ -8,3 +8,4 @@ This log tracks architectural and documentation refinements.
 - `2025-06-25` — tighten decisions section
 - `2025-06-25` — badges + status
 - `2025-06-26` — capabilities — clarify wording
+- `2025-06-26` — terminology cleanup
