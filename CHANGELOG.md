@@ -11,3 +11,4 @@ This log tracks architectural and documentation refinements.
 - `2025-06-26` — terminology cleanup
 - `2025-06-27` — rephrase capabilities
 - `2025-06-27` — license notice
+- `2025-06-27` — expand 'My Role' section
