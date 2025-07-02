@@ -13,3 +13,4 @@ This log tracks architectural and documentation refinements.
 - `2025-06-27` — license notice
 - `2025-06-27` — expand 'My Role' section
 - `2025-06-30` — gitignore
+- `2025-07-02` — trailing whitespace
