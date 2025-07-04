@@ -18,3 +18,4 @@ This log tracks architectural and documentation refinements.
 - `2025-07-03` — badges + status
 - `2025-07-04` — tighten decisions section
 - `2025-07-04` — contact block tidy
+- `2025-07-04` — rephrase TL;DR
