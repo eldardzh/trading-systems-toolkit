@@ -16,3 +16,4 @@ This log tracks architectural and documentation refinements.
 - `2025-07-02` — trailing whitespace
 - `2025-07-03` — rephrase capabilities
 - `2025-07-03` — badges + status
+- `2025-07-04` — tighten decisions section
