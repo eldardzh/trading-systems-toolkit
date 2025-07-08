@@ -19,3 +19,4 @@ This log tracks architectural and documentation refinements.
 - `2025-07-04` — tighten decisions section
 - `2025-07-04` — contact block tidy
 - `2025-07-04` — rephrase TL;DR
+- `2025-07-08` — rephrase capabilities
