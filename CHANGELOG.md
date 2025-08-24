@@ -23,3 +23,4 @@ This log tracks architectural and documentation refinements.
 - `2025-07-10` — tighten architecture overview
 - `2025-07-12` — surface key invariants
 - `2025-08-22` — ADR — chain-agnostic boundary
+- `2025-08-24` — improve mermaid diagram
