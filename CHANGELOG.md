@@ -25,3 +25,4 @@ This log tracks architectural and documentation refinements.
 - `2025-08-22` — ADR — chain-agnostic boundary
 - `2025-08-24` — improve mermaid diagram
 - `2025-08-25` — capabilities — clarify wording
+- `2025-08-27` — improve mermaid diagram
