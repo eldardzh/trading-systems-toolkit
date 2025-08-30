@@ -28,3 +28,4 @@ This log tracks architectural and documentation refinements.
 - `2025-08-27` — improve mermaid diagram
 - `2025-08-27` — production status update
 - `2025-08-29` — cross-link related repositories
+- `2025-08-30` — scope clarification
