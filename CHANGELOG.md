@@ -29,3 +29,4 @@ This log tracks architectural and documentation refinements.
 - `2025-08-27` — production status update
 - `2025-08-29` — cross-link related repositories
 - `2025-08-30` — scope clarification
+- `2025-08-31` — ADR — reorg-safe projection
