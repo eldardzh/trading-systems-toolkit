@@ -31,3 +31,4 @@ This log tracks architectural and documentation refinements.
 - `2025-08-30` — scope clarification
 - `2025-08-31` — ADR — reorg-safe projection
 - `2025-12-29` — rephrase TL;DR
+- `2025-12-30` — cross-link related repositories
