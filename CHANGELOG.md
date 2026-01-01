@@ -35,3 +35,4 @@ This log tracks architectural and documentation refinements.
 - `2025-12-31` — improve mermaid diagram
 - `2026-01-01` — capabilities — clarify wording
 - `2026-01-01` — link external references
+- `2026-01-01` — badge refresh
