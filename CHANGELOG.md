@@ -36,3 +36,4 @@ This log tracks architectural and documentation refinements.
 - `2026-01-01` — capabilities — clarify wording
 - `2026-01-01` — link external references
 - `2026-01-01` — badge refresh
+- `2026-01-02` — heading hierarchy
