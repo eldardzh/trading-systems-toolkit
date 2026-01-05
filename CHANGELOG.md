@@ -41,3 +41,4 @@ This log tracks architectural and documentation refinements.
 - `2026-01-03` — improve mermaid diagram
 - `2026-01-03` — trailing whitespace
 - `2026-01-05` — tighten decisions section
+- `2026-01-05` — heading hierarchy
