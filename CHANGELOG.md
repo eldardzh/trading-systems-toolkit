@@ -42,3 +42,4 @@ This log tracks architectural and documentation refinements.
 - `2026-01-03` — trailing whitespace
 - `2026-01-05` — tighten decisions section
 - `2026-01-05` — heading hierarchy
+- `2026-01-06` — refine engineering invariants
