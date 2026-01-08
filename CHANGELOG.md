@@ -45,3 +45,4 @@ This log tracks architectural and documentation refinements.
 - `2026-01-06` — refine engineering invariants
 - `2026-01-07` — tighten decisions section
 - `2026-01-07` — tighten decisions section
+- `2026-01-08` — markdown lint
