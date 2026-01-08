@@ -46,3 +46,4 @@ This log tracks architectural and documentation refinements.
 - `2026-01-07` — tighten decisions section
 - `2026-01-07` — tighten decisions section
 - `2026-01-08` — markdown lint
+- `2026-01-08` — tighten decisions section
